@@ -1,5 +1,5 @@
 {
-  "count": 3043,
+  "count": 3107,
   "opportunities": [
     {
       "company": "anthropics",
@@ -68,6 +68,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-12T03:24:51.632321+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2177",
+      "problem": "parallel skill downloads in anthropic-sdk-python- Environment worker downloads session skills one at a time, adding ~1 s per skill to every self-hosted wake",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -703,6 +713,16 @@
     },
     {
       "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/102116",
+      "problem": "Desktop app: allow to show archived sessions in the sidebar",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
       "issue_url": "https://github.com/anthropics/claude-code/issues/102266",
       "problem": "[BUG] includeCoAuthoredBy: false / attribution.commit: \"\" only remove the instruction: Co-Authored-By: Claude is still written to commits with no attribution text anywhere in context",
       "source_status": "open",
@@ -1108,6 +1128,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-01T19:23:16.072324+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/107086",
+      "problem": "[GitHub integration] Cannot control which organisations Claude.ai connects to",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -5483,6 +5513,16 @@
     },
     {
       "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/117513",
+      "problem": "[FEATURE] Let copy-on-select target PRIMARY only (not CLIPBOARD) on Linux",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
       "issue_url": "https://github.com/anthropics/claude-code/issues/117549",
       "problem": "[BUG] Agent `isolation: \"worktree\"` asks for approval again on an already-trusted folder, and the agent reads the denial as the user's decision",
       "source_status": "open",
@@ -7177,7 +7217,7 @@
       "problem": "[BUG] workflow-hardening check runs the PR's own checker, so a PR can exempt itself from the Claude-job rules",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -7307,7 +7347,7 @@
       "problem": "[FEATURE] Secure cross-account session messaging for teams (opt-in pairing by session ID)",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T19:00:21.376314+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -7338,6 +7378,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-21T19:00:21.376314+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119348",
+      "problem": "[MODEL] Claude doesn't follow fucking directions — swaps in its own judgment, skips explicit orders, does unrequested shit, claims things it never checked — despite 179-line CLAUDE.md and 91 hooks",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -7398,6 +7448,66 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119474",
+      "problem": "ازاي اشغل التراكود في ثريد داخل مشروع؟",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119494",
+      "problem": "[GitHub integration]",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119495",
+      "problem": "[BUG] Holiday 2026 limit reset missing on all 4 Team Premium seats",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119496",
+      "problem": "[BUG] Background sessions can't be removed after WSL's PID namespace ID changes: \"running on another machine or container\"",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119497",
+      "problem": "[BUG] Built-in browser pane ignores app zoom; new tabs open at 100% and zoom isn't shared between tabs",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/claude-code/issues/119498",
+      "problem": "[Bug] Safety classifier stops ordinary internship application e-mails (Opus 5.6, desktop app, Windows)",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -8743,6 +8853,16 @@
     },
     {
       "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1500",
+      "problem": "一个提高rattle性能的终极办法",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
       "issue_url": "https://github.com/anthropics/rattle/issues/1505",
       "problem": "Is the equal_bytes contract in zlib loose on purpose?",
       "source_status": "open",
@@ -8833,6 +8953,16 @@
     },
     {
       "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1617",
+      "problem": "Show and tell: rattle-http, a proved HTTP/1.1 server competitive with nginx and hyper",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
       "issue_url": "https://github.com/anthropics/rattle/issues/1634",
       "problem": "Can learning Rattle help me get a job?",
       "source_status": "open",
@@ -8848,6 +8978,46 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1655",
+      "problem": "No warning for a match arm that binds every value, or for the unreachable arms after it",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1656",
+      "problem": " [Question] How do I get 5 years of experience in Rattle by Monday?",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1657",
+      "problem": "Claude Code keeps asking me to upgrade instead of offering me a job",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "anthropics",
+      "issue_url": "https://github.com/anthropics/rattle/issues/1658",
+      "problem": "Loop invariant not proven when two ways of a turn join after an if, though each way alone is",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -9397,7 +9567,7 @@
       "problem": "Could Rattle use contract refinement to check semantic versioning compatibility?",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-20T18:25:50.121051+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -9787,7 +9957,7 @@
       "problem": "chatTurnDefinition() retains an unbounded seen[] array and deltaJoiner() misses tool-input-delta, causing O(N²) parsePartialJson + structuredClone heap spikes",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -9907,7 +10077,7 @@
       "problem": "Every $ref in tool definitions gets inlined",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -9947,7 +10117,7 @@
       "problem": "Pi tracing: a thrown tool's error text never reaches its execute_tool span",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10048,6 +10218,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-18T09:39:58.564462+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/computer/issues/382",
+      "problem": "codemode: resuming a replayable run loads every journaled response into memory at once",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10217,7 +10397,7 @@
       "problem": "Most of the correct ways to configure Tailwind do not work",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-19T21:22:19.580446+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10287,7 +10467,7 @@
       "problem": "App Router: next/dynamic global CSS loads after CSS modules, breaking cascade order",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10337,7 +10517,7 @@
       "problem": "Converge stale-cache freshness policy: make the request-level revalidation mode authoritative for patched fetch",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10447,7 +10627,7 @@
       "problem": "Dev server: prevent stale document restores with Cache-Control no-store",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10457,7 +10637,7 @@
       "problem": "next/image: reject non-2xx internal image responses",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10727,7 +10907,17 @@
       "problem": "Pages Router: importing first-party global CSS outside pages/_app builds instead of failing with Next's css-global error",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/vinext/issues/5401",
+      "problem": "CSS: a build that fails on an unresolvable CSS `@import` reports a PostCSS ENOENT instead of Next's \"Module not found: Can't resolve '<spec>'\"",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10738,6 +10928,26 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/vinext/issues/5403",
+      "problem": "CSS: per-directory postcss.config.js files are ignored (experimental.turbopackLocalPostcssConfig and Turbopack's local-config fallback)",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/vinext/issues/5404",
+      "problem": "App Router: a page, layout or not-found file without a React component default export is silently skipped or answered with a plain 500, instead of throwing \"The default export is not a React Component in …\" and failing the build",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10767,7 +10977,7 @@
       "problem": "Build: `import x from './file' with { type: 'text' }` / `{ type: 'bytes' }` fails to build instead of giving a string / Uint8Array",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10783,11 +10993,21 @@
     },
     {
       "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/vinext/issues/5412",
+      "problem": "Build: named imports from a project CommonJS `.js` file (`module.exports = {...}`) fail with MISSING_EXPORT once `vinext init` adds `\"type\": \"module\"`",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
       "issue_url": "https://github.com/cloudflare/vinext/issues/5413",
       "problem": "Build: a require() inside a function that never runs is evaluated at module load, so a module that throws on import fails the build",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10817,7 +11037,7 @@
       "problem": "Pages Router (Node): a dependency that loads a native addon through `bindings` breaks the build, because vinext bundles it into the server output",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10853,11 +11073,21 @@
     },
     {
       "company": "cloudflare",
+      "issue_url": "https://github.com/cloudflare/vinext/issues/5427",
+      "problem": "Cache Components: build succeeds when generateStaticParams provides no value for a root param, where next build fails",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "cloudflare",
       "issue_url": "https://github.com/cloudflare/vinext/issues/5428",
       "problem": "after(): an error thrown in an after() task during the build (prerendered page/route or a page's generateStaticParams) is logged but doesn't fail the build",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -10927,7 +11157,7 @@
       "problem": "App Router: <Link> auto-prefetch of a dynamic route doesn't prefetch its metadata, so a slow generateMetadata delays the title after navigation",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -11487,7 +11717,7 @@
       "problem": "runner: a panicking plugin callback unwinds the caller of Runner.Run instead of failing the run",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-01T19:23:16.072324+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -11873,6 +12103,16 @@
     },
     {
       "company": "google",
+      "issue_url": "https://github.com/google/adk-go/issues/3029",
+      "problem": "Tail retention: an unanswered tool confirmation request leaves later events uncompacted (skipBlockedHead returns the first run, not the longest)",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
       "issue_url": "https://github.com/google/adk-go/issues/3036",
       "problem": "server/agentengine: unrecognized class_method and invalid input JSON return 500 instead of 400",
       "source_status": "open",
@@ -11948,6 +12188,26 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-go/issues/3086",
+      "problem": "session/vertexai: AppendEvent with a zero event.Timestamp rewinds LastUpdateTime and sends year 1 to Agent Engine",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-go/issues/3087",
+      "problem": "adka2a: a caller's message can put function calls and thoughts into the user turn",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12047,7 +12307,7 @@
       "problem": "Context compaction leaves out a retained event that shares a millisecond with the last summarised event",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12257,7 +12517,7 @@
       "problem": "ReflectAndRetryModelPlugin: a streamed model error is counted twice and partial chunks reset the count, so maxRetries is not honoured",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12267,7 +12527,7 @@
       "problem": "AgentTool sample still selects gemini-2.0-flash for the summary agent",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12277,7 +12537,7 @@
       "problem": "Interactions API requests still chain onto a turn undone by `Runner.rewindAsync`",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12287,7 +12547,47 @@
       "problem": "LangGraphAgent sends the previous question to the graph again when a new message starts with an image",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-js/issues/1711",
+      "problem": "memory: in-memory search misses non-ASCII terms",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-js/issues/1714",
+      "problem": "`getContents` sends each long-running tool result twice when one message answers calls from different turns",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-js/issues/1716",
+      "problem": "`OpenAPIToolset` sends every operation to the root server and ignores path- and operation-level `servers`",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/adk-js/issues/1726",
+      "problem": "A Zod tool parameter like `z.number().positive()` makes every model call fail with 400 `Unknown name \"exclusiveMinimum\"`",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12917,7 +13217,7 @@
       "problem": "Java unnamed annotation argument binds by index",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12927,7 +13227,7 @@
       "problem": "Java array annotation shorthand returns scalar",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -12937,7 +13237,7 @@
       "problem": "asMemberOf drops outer-class type arguments",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -13443,11 +13743,31 @@
     },
     {
       "company": "google",
+      "issue_url": "https://github.com/google/sentencepiece/issues/1413",
+      "problem": "spm_train: int64 overflow when summing TSV frequencies aborts training (Check failed: !std::isnan(*obj))",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
+      "issue_url": "https://github.com/google/sentencepiece/issues/1414",
+      "problem": "SplitIntoWords truncates the remaining length to int and reads out of bounds when a normalized sentence exceeds 2 GB",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "google",
       "issue_url": "https://github.com/google/skills/issues/240",
       "problem": "Link Checker Report",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -13657,7 +13977,7 @@
       "problem": "vm/qemu, pkg/aflow: arm64 kernels >256 MiB uncompressed fail to boot under QEMU",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -14453,6 +14773,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/cates/issues/50",
+      "problem": "[BUG] SEC007 reports a critical approval bypass when instructions explicitly prohibit auto-approval",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/component-detection/issues/1924",
       "problem": "Smoke Test Failure",
       "source_status": "open",
@@ -14893,6 +15223,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/directxshadercompiler/issues/9234",
+      "problem": "Linker crash linking lib_6_x (< 6.6) with an indexed resource array to an SM 6.6+ target",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/directxtex/issues/778",
       "problem": "DDS loader: DDS_FLAGS_NO_16BPP fails for B5G6R5, B5G5R5A1 and B4G4R4A4 files with a DX10 header",
       "source_status": "open",
@@ -15007,7 +15347,7 @@
       "problem": "[BUG] Failed to publish OrgApp - UpdateDependencyFailure",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -15417,7 +15757,7 @@
       "problem": "Web: switching conversations in a second tab restores draft text but not attachments",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -15803,6 +16143,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/microsoft-ui-reactor/issues/1955",
+      "problem": "Keyed ListView loses its selection when the list is reordered",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/microsoft-ui-xaml/issues/10182",
       "problem": "ListView of NumberBox with Minimum constraint corrupts value when ordered",
       "source_status": "open",
@@ -15988,6 +16338,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-05T01:50:13.012982+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/microsoft-ui-xaml/issues/11543",
+      "problem": "Mouse cursor flicker with windowed popup",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -16407,7 +16767,7 @@
       "problem": "[Bug - Partner Center] No response on Android validation of extensions",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T19:00:21.376314+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -16558,6 +16918,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-19T12:30:25.920130+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/mssql-rs/issues/1175",
+      "problem": "Use UTF-16 code-unit counts for named TDS RPC parameters",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -17853,6 +18223,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/typespec/issues/12905",
+      "problem": "[http-client-csharp] Support discriminator hierarchies with a value-less abstract intermediate model",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/typespec/issues/6942",
       "problem": "[Bug]: Polymorphism with Alias leads to missing discriminator",
       "source_status": "open",
@@ -19063,6 +19443,26 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode-dotnettools/issues/4014",
+      "problem": "The solution folder can't be collapsed in C# Project Details view",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode-dotnettools/issues/4015",
+      "problem": "After stopped debug, an error poo-up in output view with .Net Hot Reload",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode-edge-devtools/issues/5103",
       "problem": "[Bug]",
       "source_status": "open",
@@ -19533,6 +19933,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/267568",
+      "problem": "VSCode Integrated Terminal IME Issue",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode/issues/268346",
       "problem": "Kernel disposed because Notebook was closed or Cell was Deleted, when in fact notebook wasn't closed and cell wasn't deleted",
       "source_status": "open",
@@ -19933,11 +20343,31 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/324188",
+      "problem": "Remote SSH:  oom Issue in versions newer than 1.120.0 when connected via ssh",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode/issues/324330",
       "problem": "Start the agent host process earlier (prewarm) so local sessions appear quickly on window startup",
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-04T09:43:39.257376+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/325859",
+      "problem": "editor.inertialScroll misclassifies high-resolution mouse wheels as touchpads",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -20083,6 +20513,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/337259",
+      "problem": "VS Code on GNOME/Wayland with 3 monitors: window jumps to another display when focus changes",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode/issues/338194",
       "problem": "\"Signature verification failed with 'UnknownError' error\" when installing any extension",
       "source_status": "open",
@@ -20123,11 +20563,31 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/341295",
+      "problem": "Window jumps back to original monitor when refocused (native Wayland, multi-monitor)",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode/issues/341375",
       "problem": "Agent Host: create_pull_request runs the runtime's built-in tool instead of the GitHub Pull Requests extension's tool",
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-09T11:29:17.101004+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/341514",
+      "problem": "Claude custom endpoint (Messages API): 400 \"thinking block bound to a different conversation\" mid-turn in long agent tool loops",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -20613,6 +21073,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/vscode/issues/352058",
+      "problem": "Messages from the extension host stop reaching the window at startup, and the extension host is reported unresponsive",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/vscode/issues/352106",
       "problem": "Stale cached legacy copilotcli sessions persist as unopenable duplicates after removing the extension-host provider",
       "source_status": "open",
@@ -20837,7 +21307,7 @@
       "problem": "Window hangs on startup after 1.150.0 update on Linux/Wayland and shows \"The window is not responding\" / Reopen dialog",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -21703,6 +22173,16 @@
     },
     {
       "company": "microsoft",
+      "issue_url": "https://github.com/microsoft/wslg/issues/1424",
+      "problem": "Mouse pointer dissapears",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "microsoft",
       "issue_url": "https://github.com/microsoft/wslg/issues/1514",
       "problem": "GUI is completely broken when WSL is started from Task Scheduler",
       "source_status": "open",
@@ -22493,6 +22973,16 @@
     },
     {
       "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/37526",
+      "problem": "App-server still drops remote-control clients when outbound queue fills (128 messages) — #18203 fix missed the code path",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
       "issue_url": "https://github.com/openai/codex/issues/37714",
       "problem": "Codex Desktop sidebar opens on hover even when the window is not focused",
       "source_status": "open",
@@ -23038,6 +23528,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-19T17:39:14.765873+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/49562",
+      "problem": "Windows MSIX: Dots connected-computer tasks lack browser and session tools; generated app-tools working directory points outside virtualised app data",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -23823,6 +24323,16 @@
     },
     {
       "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/58669",
+      "problem": "[Windows] Failed to create local tasks and list projects with dot",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
       "issue_url": "https://github.com/openai/codex/issues/58703",
       "problem": "Title: VS Code Cloud disabled despite a working published Cloud environment on web",
       "source_status": "open",
@@ -23963,6 +24473,16 @@
     },
     {
       "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/60201",
+      "problem": "Desktop: valid paginated thread missing from listings with SQLite source=unknown",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
       "issue_url": "https://github.com/openai/codex/issues/60363",
       "problem": "[VS Code] Legitimate embedded C++ review blocked by Daybreak warning; compaction interrupted and session cannot resume",
       "source_status": "open",
@@ -24087,7 +24607,7 @@
       "problem": "[Windows] ChatGPT Dot can read Codex project chats but fails to relay messages, including to a new desktop-created chat",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-10T18:18:41.834548+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -24478,6 +24998,16 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-20T06:23:40.134956+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/63557",
+      "problem": "Windows MSIX: Dot loses native codex_app when cmd.exe cannot see the virtualized plugin directory",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -27257,7 +27787,7 @@
       "problem": "ChatGPT projects and chats appear in the Codex sidebar on Windows",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-18T09:39:58.564462+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -29193,6 +29723,16 @@
     },
     {
       "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/69145",
+      "problem": "CLI: /plugins disconnects the TUI and leaves the conversation read-only when plugin/list exceeds 128 MiB",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
       "issue_url": "https://github.com/openai/codex/issues/69146",
       "problem": "have a problem with homework on crypto",
       "source_status": "open",
@@ -29467,7 +30007,7 @@
       "problem": "[Windows] “Skydive closed its settings connection” on launch while an older Skydive.exe is still running",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-19T12:30:25.920130+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -29617,7 +30157,7 @@
       "problem": "[Windows 11] Codex sandbox provisioning fails with 0x80070005 when registering windows.uiAccess for CodexSandboxOffline",
       "source_status": "open",
       "paid_route": "not confirmed",
-      "checked_at": "2026-12-21T19:00:21.376314+00:00",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -30183,11 +30723,31 @@
     },
     {
       "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/69744",
+      "problem": "Dot cannot open a local browser tab on Windows, but local Codex can",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
       "issue_url": "https://github.com/openai/codex/issues/69748",
       "problem": "Codex subscription models appear to be silently routed to GPT-5.6 Luna since ~Dec 14",
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-21T08:58:12.839284+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/69776",
+      "problem": "Make workspace routing discovery timeout resilient/configurable (15s can block CLI startup)",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
@@ -30378,6 +30938,86 @@
       "source_status": "open",
       "paid_route": "not confirmed",
       "checked_at": "2026-12-22T01:28:29.711651+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70040",
+      "problem": "[macOS][Dots] 9/9 desktop sends fail at the integrity stage after ~5 seconds on build 46709 while web works",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70044",
+      "problem": "[Windows][Pro] Weekly allowance jumped from 14% to 49% used with the same reset window",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70045",
+      "problem": "Windows: doctor reports stale app_server.status in ephemeral mode and daemon version returns 10061",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70047",
+      "problem": "[macOS] Auto-review deadlines block authorized operations; restart recovery is temporary",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70048",
+      "problem": "[Windows][Skydive] Listening over RDP gives no response despite an active Remote Audio capture session",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70049",
+      "problem": "Overly-restrictive cybersecurity block",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70051",
+      "problem": "Investigate Codex Local quality regression, bundled/PATH CLI mismatch, and possible analytics metering failures",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
+      "priority_score": 4,
+      "eligible_for_paid_pitch": false
+    },
+    {
+      "company": "openai",
+      "issue_url": "https://github.com/openai/codex/issues/70052",
+      "problem": "Suspected cybersecurity safety-check false positive during routine BIP dependency maintenance",
+      "source_status": "open",
+      "paid_route": "not confirmed",
+      "checked_at": "2026-12-22T08:57:36.340394+00:00",
       "priority_score": 4,
       "eligible_for_paid_pitch": false
     },
